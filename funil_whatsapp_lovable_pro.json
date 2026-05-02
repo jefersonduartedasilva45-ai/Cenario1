@@ -1,0 +1,125 @@
+{
+  "name": "FUNIL WHATSAPP LOVABLE PRO",
+  "flow": [
+    {
+      "id": 1,
+      "module": "gateway:CustomWebHook",
+      "parameters": {
+        "hook": 2247262
+      }
+    },
+    {
+      "id": 2,
+      "module": "json:ParseJSON",
+      "mapper": {
+        "json": "{{1.value}}"
+      }
+    },
+    {
+      "id": 3,
+      "module": "google-email:sendAnEmail",
+      "mapper": {
+        "to": "{{2.email}}",
+        "subject": "🚀 Seu acesso foi liberado",
+        "content": "Seu acesso já está liberado com desconto. Acesse agora: https://pay.kiwify.com.br/2kRv6SE"
+      }
+    },
+    {
+      "id": 4,
+      "module": "http:MakeRequest",
+      "mapper": {
+        "url": "{{Z_API_BASE_URL}}/instances/{{Z_API_INSTANCE_ID}}/token/{{Z_API_TOKEN}}/send-text",
+        "method": "post",
+        "headers": [
+          {
+            "name": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "name": "Client-Token",
+            "value": "{{Z_API_CLIENT_TOKEN}}"
+          }
+        ],
+        "jsonStringBodyContent": "{ \"phone\": \"{{2.phone}}\", \"message\": \"🔥 Seu acesso com 35% OFF está liberado! 👉 https://pay.kiwify.com.br/2kRv6SE\" }"
+      }
+    },
+    {
+      "id": 5,
+      "module": "tools:Sleep",
+      "parameters": {
+        "seconds": 600
+      }
+    },
+    {
+      "id": 6,
+      "module": "http:MakeRequest",
+      "mapper": {
+        "url": "{{Z_API_BASE_URL}}/instances/{{Z_API_INSTANCE_ID}}/token/{{Z_API_TOKEN}}/send-text",
+        "method": "post",
+        "headers": [
+          {
+            "name": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "name": "Client-Token",
+            "value": "{{Z_API_CLIENT_TOKEN}}"
+          }
+        ],
+        "jsonStringBodyContent": "{ \"phone\": \"{{2.phone}}\", \"message\": \"👀 Vi que você ainda não ativou… pode expirar hoje 👉 https://pay.kiwify.com.br/2kRv6SE\" }"
+      }
+    },
+    {
+      "id": 7,
+      "module": "tools:Sleep",
+      "parameters": {
+        "seconds": 3600
+      }
+    },
+    {
+      "id": 8,
+      "module": "http:MakeRequest",
+      "mapper": {
+        "url": "{{Z_API_BASE_URL}}/instances/{{Z_API_INSTANCE_ID}}/token/{{Z_API_TOKEN}}/send-text",
+        "method": "post",
+        "headers": [
+          {
+            "name": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "name": "Client-Token",
+            "value": "{{Z_API_CLIENT_TOKEN}}"
+          }
+        ],
+        "jsonStringBodyContent": "{ \"phone\": \"{{2.phone}}\", \"message\": \"🚀 Mais de 2.800 pessoas já ativaram 👉 https://pay.kiwify.com.br/2kRv6SE\" }"
+      }
+    },
+    {
+      "id": 9,
+      "module": "tools:Sleep",
+      "parameters": {
+        "seconds": 86400
+      }
+    },
+    {
+      "id": 10,
+      "module": "http:MakeRequest",
+      "mapper": {
+        "url": "{{Z_API_BASE_URL}}/instances/{{Z_API_INSTANCE_ID}}/token/{{Z_API_TOKEN}}/send-text",
+        "method": "post",
+        "headers": [
+          {
+            "name": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "name": "Client-Token",
+            "value": "{{Z_API_CLIENT_TOKEN}}"
+          }
+        ],
+        "jsonStringBodyContent": "{ \"phone\": \"{{2.phone}}\", \"message\": \"⏳ Última chance com desconto 👉 https://pay.kiwify.com.br/2kRv6SE\" }"
+      }
+    }
+  ]
+}
