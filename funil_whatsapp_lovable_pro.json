@@ -28,7 +28,7 @@
       "id": 4,
       "module": "http:MakeRequest",
       "mapper": {
-        "url": "https://api.z-api.io/instances/3F27FE63F7EC21AE3A14AAA33AE3F93B/token/C55D0943C80FEC57C9328F3B/send-text",
+        "url": "{{Z_API_BASE_URL}}/instances/{{Z_API_INSTANCE_ID}}/token/{{Z_API_TOKEN}}/send-text",
         "method": "post",
         "headers": [
           {
@@ -37,7 +37,7 @@
           },
           {
             "name": "Client-Token",
-            "value": "C55D0943C80FEC57C9328F3B"
+            "value": "{{Z_API_CLIENT_TOKEN}}"
           }
         ],
         "jsonStringBodyContent": "{ \"phone\": \"{{2.phone}}\", \"message\": \"🔥 Seu acesso com 35% OFF está liberado! 👉 https://pay.kiwify.com.br/2kRv6SE\" }"
@@ -54,7 +54,7 @@
       "id": 6,
       "module": "http:MakeRequest",
       "mapper": {
-        "url": "https://api.z-api.io/instances/3F27FE63F7EC21AE3A14AAA33AE3F93B/token/C55D0943C80FEC57C9328F3B/send-text",
+        "url": "{{Z_API_BASE_URL}}/instances/{{Z_API_INSTANCE_ID}}/token/{{Z_API_TOKEN}}/send-text",
         "method": "post",
         "headers": [
           {
@@ -63,7 +63,7 @@
           },
           {
             "name": "Client-Token",
-            "value": "C55D0943C80FEC57C9328F3B"
+            "value": "{{Z_API_CLIENT_TOKEN}}"
           }
         ],
         "jsonStringBodyContent": "{ \"phone\": \"{{2.phone}}\", \"message\": \"👀 Vi que você ainda não ativou… pode expirar hoje 👉 https://pay.kiwify.com.br/2kRv6SE\" }"
@@ -80,7 +80,7 @@
       "id": 8,
       "module": "http:MakeRequest",
       "mapper": {
-        "url": "https://api.z-api.io/instances/3F27FE63F7EC21AE3A14AAA33AE3F93B/token/C55D0943C80FEC57C9328F3B/send-text",
+        "url": "{{Z_API_BASE_URL}}/instances/{{Z_API_INSTANCE_ID}}/token/{{Z_API_TOKEN}}/send-text",
         "method": "post",
         "headers": [
           {
@@ -89,7 +89,7 @@
           },
           {
             "name": "Client-Token",
-            "value": "C55D0943C80FEC57C9328F3B"
+            "value": "{{Z_API_CLIENT_TOKEN}}"
           }
         ],
         "jsonStringBodyContent": "{ \"phone\": \"{{2.phone}}\", \"message\": \"🚀 Mais de 2.800 pessoas já ativaram 👉 https://pay.kiwify.com.br/2kRv6SE\" }"
@@ -106,7 +106,7 @@
       "id": 10,
       "module": "http:MakeRequest",
       "mapper": {
-        "url": "https://api.z-api.io/instances/3F27FE63F7EC21AE3A14AAA33AE3F93B/token/C55D0943C80FEC57C9328F3B/send-text",
+        "url": "{{Z_API_BASE_URL}}/instances/{{Z_API_INSTANCE_ID}}/token/{{Z_API_TOKEN}}/send-text",
         "method": "post",
         "headers": [
           {
@@ -115,7 +115,7 @@
           },
           {
             "name": "Client-Token",
-            "value": "C55D0943C80FEC57C9328F3B"
+            "value": "{{Z_API_CLIENT_TOKEN}}"
           }
         ],
         "jsonStringBodyContent": "{ \"phone\": \"{{2.phone}}\", \"message\": \"⏳ Última chance com desconto 👉 https://pay.kiwify.com.br/2kRv6SE\" }"
